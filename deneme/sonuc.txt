@@ -1,0 +1,20 @@
+karsilama 5
+dil true | Gulp & Grow | en-US | 412 | 915 | --g-top: 52px; --g-right: 0px; --g-bottom: 0px; --g-left: 0px;
+kopruler object,object,object
+google com.tekeligame.balikavi/.MainActivity No Google account found on this phone. Add one in your phone’s settings and try again.
+dil degistir 1
+geri hesabi kapatti True
+pano deneme 123 link https://play.google.com/store/apps/details?id=com.tekeligame.balikavi
+fotograf True
+odul ekrani com.tekeligame.balikavi/com.google.android.libraries.ads.mobile.sdk.common.AdActivity
+kapandi True
+odul verildi kalan 9
+gecis ekrani com.tekeligame.balikavi/com.google.android.libraries.ads.mobile.sdk.common.AdActivity bekliyor
+kapandi True
+gecis devam sayac 0
+geri sonrasi com.tekeligame.balikavi/.MainActivity
+donus com.tekeligame.balikavi/.MainActivity Gulp & Grow
+dil false,Balık Avı
+surec 3167
+cokme 0
+js hatalari 1
